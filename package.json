@@ -4,7 +4,7 @@
   "description": "RethinkDB plugin for Spawnpoint on NPM",
   "main": "spawnpoint-rethinkdb.js",
   "scripts": {
-    "test": "npm run lint",
+    "test": "npm run lint && node test/plugin.js",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "precommit": "lint"
